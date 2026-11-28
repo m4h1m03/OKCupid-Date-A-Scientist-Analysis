@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+
+# Data (too large for GitHub; download separately)
+profiles.csv
+*.zip
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
