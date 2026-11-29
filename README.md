@@ -20,7 +20,7 @@ Test-set results on the same stratified 60/40 split for all three models. Always
 - Adding `body_type` gives a clear gain (about 2.4 points). The `orientation` gain (about 0.26 points) is within the noise between different splits.
 - Adding `body_type` caught more men but missed more women, and `orientation` recovered part of that.
 
-The full analysis, charts and interpretation are in the notebook.
+The full analysis, charts and interpretation are in the notebook. A short slide deck summarising the project is in [`presentation/OkCupid-sex-prediction-slides.pdf`](presentation/OkCupid-sex-prediction-slides.pdf).
 
 ## Data
 
@@ -52,6 +52,8 @@ Then open `OKCupid-Date-A-Scientist-Starter/date-a-scientist.ipynb` and choose K
 ├── OKCupid-Date-A-Scientist-Starter/
 │   ├── date-a-scientist.ipynb   # analysis, models and conclusions
 │   └── profiles.csv             # not in the repo, download separately
+├── presentation/
+│   └── OkCupid-sex-prediction-slides.pdf   # 6-slide summary
 ├── requirements.txt
 └── README.md
 ```
